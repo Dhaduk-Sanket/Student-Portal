@@ -1,0 +1,273 @@
+/* ===== Global Reset ===== */
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+    font-family: Arial, sans-serif;
+}
+
+body {
+    background: #eef3ff;
+    min-height: 100vh;
+}
+
+/* ===== Utility ===== */
+.hidden {
+    display: none !important;
+}
+
+.success-msg {
+    margin-top: 8px;
+    font-size: 13px;
+    color: green;
+}
+
+.error-msg {
+    margin-top: 8px;
+    font-size: 13px;
+    color: red;
+}
+
+/* ===== LOGIN PAGE ===== */
+
+.auth-container {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    min-height: 100vh;
+}
+
+.auth-card {
+    background: #ffffff;
+    padding: 25px 30px;
+    width: 360px;
+    border-radius: 10px;
+    box-shadow: 0 4px 15px rgba(0,0,0,0.12);
+}
+
+.portal-title {
+    text-align: center;
+    margin-bottom: 5px;
+    color: #283593;
+}
+
+.portal-subtitle {
+    text-align: center;
+    font-size: 13px;
+    margin-bottom: 18px;
+    color: #555;
+}
+
+label {
+    display: block;
+    font-size: 14px;
+    margin: 6px 0 3px;
+    color: #444;
+}
+
+input, textarea {
+    width: 100%;
+    padding: 8px 10px;
+    margin-bottom: 6px;
+    border-radius: 5px;
+    border: 1px solid #b0bec5;
+    font-size: 14px;
+    outline: none;
+}
+
+input:focus, textarea:focus {
+    border-color: #3949ab;
+}
+
+button {
+    width: 100%;
+    padding: 9px 10px;
+    margin-top: 8px;
+    border-radius: 5px;
+    border: none;
+    background: #3949ab;
+    color: #fff;
+    font-size: 15px;
+    cursor: pointer;
+}
+
+button:hover {
+    background: #303f9f;
+}
+
+.note {
+    margin-top: 10px;
+    font-size: 12px;
+    color: #777;
+}
+
+/* ===== DASHBOARD LAYOUT ===== */
+
+.app-container {
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
+}
+
+/* Top bar */
+.topbar {
+    background: #283593;
+    color: #fff;
+    padding: 12px 20px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+
+.topbar h1 {
+    font-size: 20px;
+}
+
+.topbar-tag {
+    display: inline-block;
+    margin-left: 10px;
+    padding: 2px 8px;
+    border-radius: 20px;
+    background: rgba(255,255,255,0.15);
+    font-size: 11px;
+}
+
+.topbar-right {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+}
+
+.user-name {
+    font-size: 14px;
+}
+
+.logout-btn {
+    width: auto;
+    padding: 6px 12px;
+    background: #e53935;
+}
+
+.logout-btn:hover {
+    background: #c62828;
+}
+
+/* Body layout */
+.main-layout {
+    display: flex;
+    min-height: calc(100vh - 56px);
+}
+
+/* Sidebar */
+.sidebar {
+    width: 190px;
+    background: #f5f5f5;
+    border-right: 1px solid #ddd;
+    padding: 12px;
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+}
+
+.nav-link {
+    width: 100%;
+    padding: 8px 10px;
+    text-align: left;
+    background: transparent;
+    color: #333;
+    border-radius: 6px;
+    border: none;
+    cursor: pointer;
+    font-size: 14px;
+}
+
+.nav-link:hover {
+    background: #e3e7ff;
+}
+
+.nav-link.active {
+    background: #3949ab;
+    color: #fff;
+}
+
+/* Content */
+.content {
+    flex: 1;
+    padding: 15px 20px;
+    overflow-y: auto;
+}
+
+.section h2 {
+    margin-bottom: 10px;
+    color: #333;
+}
+
+/* Cards & grid */
+.card {
+    background: #fff;
+    border-radius: 10px;
+    padding: 15px 18px;
+    box-shadow: 0 2px 8px rgba(0,0,0,0.08);
+    margin-bottom: 15px;
+}
+
+.card h3 {
+    margin-bottom: 10px;
+    color: #283593;
+}
+
+.grid-2 {
+    display: grid;
+    grid-template-columns: 1.2fr 1.5fr;
+    gap: 15px;
+}
+
+/* Tables */
+table {
+    width: 100%;
+    border-collapse: collapse;
+    font-size: 14px;
+}
+
+th, td {
+    padding: 8px 10px;
+    border-bottom: 1px solid #e0e0e0;
+    text-align: left;
+}
+
+th {
+    background: #f3f4ff;
+    font-weight: bold;
+}
+
+/* About Us list */
+.about-list {
+    list-style: disc;
+    padding-left: 18px;
+    font-size: 14px;
+}
+
+.about-list li {
+    margin-bottom: 6px;
+}
+
+/* Responsive adjustments */
+@media (max-width: 800px) {
+    .main-layout {
+        flex-direction: column;
+    }
+
+    .sidebar {
+        width: 100%;
+        flex-direction: row;
+        overflow-x: auto;
+    }
+
+    .nav-link {
+        white-space: nowrap;
+    }
+
+    .grid-2 {
+        grid-template-columns: 1fr;
+    }
+}
